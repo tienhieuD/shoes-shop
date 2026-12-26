@@ -19,7 +19,7 @@ header("Pragma: no-cache");
 	</ul>
 </nav>
 <div class='logo'>
-	<a href='index.php'>Shoes <p class='slogan'> Rule the world.</p> </a>
+	<a href='index.php'>Nhà Lá <p class='slogan'> Rule the world.</p> </a>
 </div>
 <div class='main-menu' id ="main-menu">
 	<?php 

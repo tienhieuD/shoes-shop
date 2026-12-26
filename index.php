@@ -6,7 +6,7 @@
 <html>
 
 <head>
-    <title>Shop Giầy Shoes</title>
+    <title>Nhà Lá</title>
     <?php 
 		require('libralies.php'); 
 	?>
